@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy==1.4.49
+pymysql
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+pydantic
+email-validator
+python-dotenv
